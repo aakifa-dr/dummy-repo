@@ -1,0 +1,5 @@
+cd dummy-repo
+echo "hello" > test.txt
+git add test.txt
+git commit -m "Add test file"
+git push
